@@ -1,0 +1,26 @@
+@import '../../styles/variables.less';
+
+.positions {
+  &-bar {
+    display: flex;
+    gap: 3px;
+    height: 20px;
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--bg-primary);
+  }
+
+  &-bar__cash {
+    flex: 1;
+    background: var(--bg-secondary);
+  }
+
+  &-alloc {
+    &__label { .text-muted(); font-size: 11px; }
+    &__value { color: var(--text-primary); font-weight: 600; font-size: 16px; }
+  }
+}
+
+.t-pnl-pos { color: #4caf50; }
+.t-pnl-neg { color: #f44336; }
+.t-code    { color: var(--accent); }

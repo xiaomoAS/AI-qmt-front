@@ -1,0 +1,86 @@
+@import '../../styles/variables.less';
+
+.overview {
+  // KPI 卡片
+  &-kpi__label {
+    .text-muted();
+    font-size: 11px;
+    margin-bottom: 4px;
+  }
+
+  &-kpi__value {
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--text-primary);
+  }
+
+  &-kpi__suffix {
+    font-size: 11px;
+    margin-top: 2px;
+  }
+
+  // 市场状态
+  &-market__label {
+    .text-muted();
+    font-size: 11px;
+  }
+
+  &-market__reasoning {
+    .text-muted();
+    font-size: 11px;
+    line-height: 1.7;
+    margin-top: 8px;
+  }
+
+  // 风控规则
+  &-risk__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  &-risk__name {
+    .text-muted();
+    font-size: 11px;
+  }
+
+  &-risk__val {
+    .text-muted();
+    font-size: 11px;
+  }
+
+  &-risk__empty {
+    .text-muted();
+    font-size: 12px;
+  }
+
+  // 图表空态
+  &-chart__empty {
+    text-align: center;
+    .text-muted();
+    padding: 40px 0;
+  }
+}
+
+// 通用 KV 行
+.kv-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+
+  &__label {
+    .text-muted();
+    font-size: 12px;
+  }
+
+  &__value {
+    color: var(--text-primary);
+    font-size: 12px;
+    font-weight: 500;
+  }
+}

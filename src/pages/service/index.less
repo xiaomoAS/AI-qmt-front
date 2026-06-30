@@ -1,0 +1,23 @@
+@import '../../styles/variables.less';
+
+.service {
+  &-dot {
+    display: inline-block;
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    margin-right: 6px;
+    &--ok  { background: #4caf50; box-shadow: 0 0 4px #4caf5088; }
+    &--err { background: #f44336; box-shadow: 0 0 4px #f4433688; }
+  }
+
+  &-error-box {
+    margin-top: 8px;
+    padding: 6px;
+    background: var(--bg-primary);
+    border-radius: 4px;
+    color: #f44336;
+    font-size: 11px;
+  }
+
+  &-empty { .text-muted(); text-align: center; padding: 24px 0; }
+}

@@ -1,0 +1,71 @@
+@import '../../styles/variables.less';
+
+.app-layout {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.app-header {
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 52px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  &__title {
+    color: var(--text-primary);
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  &__tag {
+    font-size: 11px;
+  }
+
+  &__status {
+    font-size: 12px;
+  }
+
+  &__asset-label {
+    .text-muted();
+    font-size: 12px;
+  }
+
+  &__asset-value {
+    .text-primary();
+    font-weight: 600;
+  }
+
+  &__theme-icon {
+    font-size: 14px;
+  }
+}
+
+.app-sider {
+  background: var(--bg-secondary);
+  border-right: 1px solid var(--border);
+
+  &__menu {
+    background: transparent;
+    border: none;
+    margin-top: 8px;
+  }
+}
+
+.app-content {
+  padding: 16px;
+  overflow: auto;
+  background: var(--bg-primary);
+}
+
+// 页面通用：loading 居中
+.page-loading {
+  margin-top: 80px;
+  display: block;
+  text-align: center;
+}

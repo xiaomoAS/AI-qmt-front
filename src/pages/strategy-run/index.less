@@ -1,0 +1,72 @@
+@import '../../styles/variables.less';
+
+.sr {
+  // 模块状态栏
+  &-status-bar {
+    display: flex; gap: 24px; flex-wrap: wrap; align-items: center;
+  }
+
+  &-mod-item {
+    display: flex; align-items: center; gap: 6px;
+  }
+
+  &-mod-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    display: inline-block; flex-shrink: 0;
+  }
+
+  &-mod-label { color: var(--text-primary); font-size: 12px; }
+  &-mod-meta  { .text-muted(); font-size: 10px; }
+
+  &-stat {
+    font-size: 11px;
+    .text-muted();
+    strong { color: var(--text-primary); }
+    &--alert strong { color: #f44336; }
+  }
+
+  // 大盘判定
+  &-market-label { .text-muted(); font-size: 11px; }
+  &-reasoning    { .text-muted(); font-size: 11px; line-height: 1.7; margin-top: 8px; }
+
+  // 下游影响
+  &-impact {
+    margin-bottom: 6px;
+    &__label { font-size: 11px; .text-muted(); margin-bottom: 2px; }
+    &__value { font-size: 12px; color: var(--text-primary); word-break: break-all; }
+  }
+
+  // 市场环境
+  &-env-title { font-size: 11px; .text-muted(); margin-bottom: 6px; }
+
+  // 资讯行
+  &-news-row {
+    display: flex; gap: 4px; margin-bottom: 3px; font-size: 11px;
+    a   { color: var(--accent); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    span{ color: var(--text-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  }
+
+  // 风控告警条目
+  &-alert-row {
+    padding: 3px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 12px;
+    &__time   { .text-muted(); font-family: monospace; }
+    &__stock  { font-family: monospace; color: var(--accent); }
+    &__detail { .text-muted(); margin-left: 4px; }
+  }
+
+  // 交易动作条目
+  &-action-row {
+    padding: 5px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 12px;
+    &__meta   { display: flex; align-items: center; gap: 6px; }
+    &__time   { font-family: monospace; .text-muted(); }
+    &__cycle  { .text-muted(); }
+    &__elapsed{ .text-muted(); }
+    &__info   { .text-muted(); margin-top: 2px; }
+  }
+
+  &-empty { .text-muted(); font-size: 12px; }
+}

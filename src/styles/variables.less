@@ -1,0 +1,28 @@
+// ─── CSS 变量引用（由 AppLayout 注入到 :root）─────────────
+// 直接用 var() 消费，自动跟随暗/亮主题切换
+
+// 公共工具 mixin
+.card-base() {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+}
+
+.head-base() {
+  border-bottom: 1px solid var(--border);
+  color: var(--text-primary);
+}
+
+.text-muted() {
+  color: var(--text-muted);
+}
+
+.text-primary() {
+  color: var(--text-primary);
+}
+
+// 公共工具类（可直接 className 使用）
+.t-muted  { color: var(--text-muted) !important; }
+.t-primary{ color: var(--text-primary) !important; }
+.t-accent { color: var(--accent) !important; }
+.t-error  { color: #f44336 !important; }
+.t-success{ color: #4caf50 !important; }
